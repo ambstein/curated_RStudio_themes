@@ -18,7 +18,7 @@ library(rstudioapi)
 
 ## Night Owlish Theme by batpigandme
 
-![](images/Screenshot 2026-11-29 at 11.28.35 AM-04.png)
+![](images/Screenshot%202026-11-29%20at%2011.28.35%20AM-04.png)
 
 ```{r nightowlish}
 rstudioapi::
@@ -31,7 +31,7 @@ rstudioapi::
 
 ## SynthWave85 Theme by jnolis
 
-![](images/Screenshot 2026-11-29 at 11.34.28 AM-03.png)
+![](images/Screenshot%202026-11-29%20at%2011.34.28%20AM-03.png)
 
 ```{r synthwave}
 
@@ -136,7 +136,7 @@ rstudioapi::addTheme("https://raw.githubusercontent.com/braudm/rstudio_umi_theme
 
 MyBoldGothPastelDark
 
-![](images/Screenshot 2026-11-29 at 12.27.34 PM-01.png)
+![](images/Screenshot%202026-11-29%20at%2012.27.34%20PM-01.png)
 
 Un-comment whichever ones you'd like to install
 
