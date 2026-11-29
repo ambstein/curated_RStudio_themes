@@ -1,6 +1,6 @@
 # RStudio Themes Curated by ambstein
 
-open file "RStudio_themes_withpreviews.qmd" to see previews & download any/all themes you like! 
+open file "RStudio_themes_withpreviews.qmd" to see previews & download any/all themes you like.
 
 That's really it. Thanks for checking out my github :) 
 
