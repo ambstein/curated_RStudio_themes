@@ -18,7 +18,7 @@ library(rstudioapi)
 
 ## Night Owlish Theme by batpigandme
 
-![](images/Screenshot 2026-11-29 at 11.28.35 AM-03.png){fig-alt="A theme set on a dark blue background, with light blue, green, white, and orange text." width="2036"}
+![](images/Screenshot 2026-11-29 at 11.28.35 AM-04.png)
 
 ```{r nightowlish}
 rstudioapi::
@@ -31,7 +31,7 @@ rstudioapi::
 
 ## SynthWave85 Theme by jnolis
 
-![](images/Screenshot 2026-11-29 at 11.34.28 AM-02.png)
+![](images/Screenshot 2026-11-29 at 11.34.28 AM-03.png)
 
 ```{r synthwave}
 
@@ -106,7 +106,7 @@ If you like barbie light but don't like the lime green strings, see customized/a
 
 ## Adapted Barbie Light by ambstein (adapted from emhogg)
 
-![](images/Screenshot 2026-11-29 at 12.24.20 PM.png)
+![](images/Screenshot%202026-11-29%20at%2012.24.20%20PM.png)
 
 ```{r barbie_light_custom}
 
@@ -136,7 +136,7 @@ rstudioapi::addTheme("https://raw.githubusercontent.com/braudm/rstudio_umi_theme
 
 MyBoldGothPastelDark
 
-![](images/Screenshot 2026-11-29 at 12.27.34 PM.png)
+![](images/Screenshot 2026-11-29 at 12.27.34 PM-01.png)
 
 Un-comment whichever ones you'd like to install
 
