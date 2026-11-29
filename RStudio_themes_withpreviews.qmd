@@ -134,7 +134,7 @@ rstudioapi::addTheme(barbie_dark, apply = FALSE)
 rstudioapi::addTheme("https://raw.githubusercontent.com/braudm/rstudio_umi_theme/master/Umi.rstheme", apply = FALSE, force = TRUE, globally = FALSE)
 ```
 
-## Goth Pastel themes by camilamedeiros
+## Goth & Nature Pastel themes by camilamedeiros
 
 MyBoldGothPastelDark
 
