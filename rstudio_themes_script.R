@@ -58,30 +58,25 @@ barbie_dark <- "https://raw.githubusercontent.com/emhogg/r_studio_themes/main/Ba
 rstudioapi::addTheme(barbie_dark, apply = FALSE)
 
 # installing themes by camilamedeiros ----
-# library(rstudioapi) # un-comment if necessary
-# then, run
-#   addTheme("/url-to-the-rstheme/", apply = FALSE)
-      # replace "/url-to-the-rstheme/" above with one of the below:
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels3.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastel.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastelDark.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel2.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsGreen.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsPink.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePinkGreen.rstheme
-        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/PantoneFallWinter23.rstheme
-
-# for example:
+library(rstudioapi) # un-comment if necessary
+# then
+# un-comment whichever one (or multiple) you'd like to install
 # addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme", apply = FALSE)
-
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels3.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastel.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastelDark.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel2.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsGreen.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsPink.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePinkGreen.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/PantoneFallWinter23.rstheme", apply = FALSE)
 
 # downloading Umi theme ----
 #   shades of greens and blues
 rstudioapi::addTheme("https://raw.githubusercontent.com/braudm/rstudio_umi_theme/master/Umi.rstheme", apply = FALSE, force = TRUE, globally = FALSE)
 
-# installing my customized version of Barbie Light
+# installing my customized version of Barbie Light ----
 rstudioapi::addTheme("https://raw.githubusercontent.com/ambstein/curated_RStudio_themes/main/Barbie_Light_custom.rstheme", apply = FALSE)
