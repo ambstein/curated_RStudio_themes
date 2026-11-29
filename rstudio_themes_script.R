@@ -82,3 +82,6 @@ rstudioapi::addTheme(barbie_dark, apply = FALSE)
 # downloading Umi theme ----
 #   shades of greens and blues
 rstudioapi::addTheme("https://raw.githubusercontent.com/braudm/rstudio_umi_theme/master/Umi.rstheme", apply = FALSE, force = TRUE, globally = FALSE)
+
+# installing my customized version of Barbie Light
+rstudioapi::addTheme("https://raw.githubusercontent.com/ambstein/curated_RStudio_themes/main/Barbie_Light_custom.rstheme", apply = FALSE)
