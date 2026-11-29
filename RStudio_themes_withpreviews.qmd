@@ -148,7 +148,7 @@ Un-comment whichever ones you'd like to install
 # GothPastels2
 # addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme", apply = FALSE)
 
-# GothPastels3
+# GothPastels3 (my personal current fav)
 # addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels3.rstheme", apply = FALSE)
 
 # MyBoldGothPastel
