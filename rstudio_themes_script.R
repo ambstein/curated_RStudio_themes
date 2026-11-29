@@ -1,7 +1,7 @@
 # installing a bunch of R Studio themes :)
-    # to see all of them, run all of these lines of code then navigate to
-      # Tools -> Global Options -> Appearance & then you can see a preview of
-        # each theme in R Studio.
+# to see previews of them, run all of these lines of code then navigate to
+  # Tools -> Global Options -> Appearance & then you can see a preview of
+    # each theme in R Studio.
 # for any theme, if you want to apply it automatically, change apply = FALSE
   # to apply = TRUE
 
