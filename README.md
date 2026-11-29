@@ -1,4 +1,4 @@
-# RStudio Themes Curated by ambstein
+# RStudio Themes — curated by ambstein
 
 open file "RStudio_themes_withpreviews.qmd" to see previews & download any/all themes you like.
 
