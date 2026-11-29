@@ -18,8 +18,6 @@ library(rstudioapi)
 
 ## Night Owlish Theme by batpigandme
 
-![](images/Screenshot%202026-11-29%20at%2011.28.35%20AM-02.png){fig-alt="A theme set on a dark blue background, with light blue, green, white, and orange text."}
-
 ![](images/Screenshot 2026-11-29 at 11.28.35 AM-03.png){fig-alt="A theme set on a dark blue background, with light blue, green, white, and orange text." width="2036"}
 
 ```{r nightowlish}
