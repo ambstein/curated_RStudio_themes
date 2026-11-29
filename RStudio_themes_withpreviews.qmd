@@ -125,6 +125,15 @@ barbie_dark <- "https://raw.githubusercontent.com/emhogg/r_studio_themes/main/Ba
 rstudioapi::addTheme(barbie_dark, apply = FALSE)
 ```
 
+## Umi by braudm
+
+![](images/umi.png)
+
+```{r umi}
+
+rstudioapi::addTheme("https://raw.githubusercontent.com/braudm/rstudio_umi_theme/master/Umi.rstheme", apply = FALSE, force = TRUE, globally = FALSE)
+```
+
 ## Goth Pastel themes by camilamedeiros
 
 MyBoldGothPastelDark
