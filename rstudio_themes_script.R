@@ -62,21 +62,21 @@ rstudioapi::addTheme(barbie_dark, apply = FALSE)
 # then, run
 #   addTheme("/url-to-the-rstheme/", apply = FALSE)
       # replace "/url-to-the-rstheme/" above with one of the below:
-        # https://github.com/camilamedeiros/RThemes/blob/main/GothPastels.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/GothPastels2.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/GothPastels2.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/GothPastels3.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/MyBoldGothPastel.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/MyBoldGothPastelDark.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/MyHappyGothPastel.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/MyHappyGothPastel2.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/NaturePastelsGreen.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/NaturePastelsPink.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/NaturePinkGreen.rstheme
-        # https://github.com/camilamedeiros/RThemes/blob/main/PantoneFallWinter23.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels3.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastel.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastelDark.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel2.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsGreen.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsPink.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePinkGreen.rstheme
+        # https://raw.githubusercontent.com/camilamedeiros/RThemes/main/PantoneFallWinter23.rstheme
 
 # for example:
-# addTheme("https://github.com/camilamedeiros/RThemes/blob/main/GothPastels.rstheme", apply = FALSE)
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme", apply = FALSE)
 
 
 # downloading Umi theme ----
