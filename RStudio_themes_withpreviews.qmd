@@ -4,23 +4,167 @@ format: html
 editor: visual
 ---
 
-## Quarto
+# Instructions/Tips for Download
 
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+to see previews of them, run all of these lines of code then navigate to Tools -\> Global Options -\> Appearance & then you can see a preview of each theme in R Studio. For any theme, if you want to apply it automatically, change apply = FALSE to apply = TRUE
 
-## Running Code
+## Optional Setup Chunk — Un-comment & run if needed
 
-When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+```{r setup}
+# install.packages("rstudioapi")
+library(rstudioapi)
 
-```{r}
-1 + 1
 ```
 
-You can add options to executable code like this
+## Night Owlish Theme by batpigandme
 
-```{r}
-#| echo: false
-2 * 2
+![](images/Screenshot%202026-11-29%20at%2011.28.35%20AM-02.png){fig-alt="A theme set on a dark blue background, with light blue, green, white, and orange text."}
+
+![](images/Screenshot 2026-11-29 at 11.28.35 AM-03.png){fig-alt="A theme set on a dark blue background, with light blue, green, white, and orange text." width="2036"}
+
+```{r nightowlish}
+rstudioapi::
+  addTheme(
+  "https://raw.githubusercontent.com/batpigandme/night-owlish/master/rstheme/night-owlish.rstheme", 
+  apply = FALSE
+  )
+
 ```
 
-The `echo: false` option disables the printing of code (only output is displayed).
+## SynthWave85 Theme by jnolis
+
+![](images/Screenshot 2026-11-29 at 11.34.28 AM-02.png)
+
+```{r synthwave}
+
+rstudioapi::addTheme("https://raw.githubusercontent.com/jnolis/synthwave85/master/Synthwave85.rstheme", FALSE, TRUE, FALSE) # to automatically apply, change first FALSE to TRUE
+
+```
+
+## daRk Studio & Keep it Stupid Simple (KISS) by rileytwo
+
+KISS theme
+
+![](images/rstudio-KISS_theme.png){fig-alt="RStudio theme on a black background with blue, purple, pink, white, and green text"}
+
+```{r darkstudio}
+
+darkstudio # (makes background grey instead of blue for default themes Modern and Sky)
+remotes::install_github("rileytwo/darkstudio")
+darkstudio::activate() 
+
+# KISS (a simple RStudio theme)
+addTheme("https://raw.githubusercontent.com/rileytwo/kiss/main/rstudio/kiss.rstheme", FALSE, TRUE, FALSE)
+```
+
+## Yule Studio by gadenbuie
+
+![](images/yulestudio.png){fig-alt="a christmas/winter holiday themed rstudio theme (red and green on a dark grey background)"}
+
+```{r yulestudio}
+
+yule_theme <- fs::path_temp("Yule-RStudio", ext = "rstheme")
+download.file("https://git.io/yule-rstudio", yule_theme)
+rstudioapi::addTheme(yule_theme, apply = FALSE)
+```
+
+## VS-inspired theme by rscodeio
+
+![](images/rscodeio.png)
+
+```{r rscodeio}
+
+remotes::install_github("anthonynorth/rscodeio")
+rscodeio::install_theme()
+
+# to uninstall the dark theme portion of rscodeio
+# run
+#remotes::install_github("anthonynorth/rscodeio")
+#rscodeio::deactivate_menu_theme
+```
+
+## Oceanic Eighties by gadenbuie
+
+![](images/oceanit-eighties.png)
+
+```{r oceanic}
+
+oceanic_theme <- fs::path_temp("Oceanic-Eighties", ext = "rstheme")
+download.file("https://git.io/rstudio-theme-oceanic-eighties", oceanic_theme)
+rstudioapi::addTheme(oceanic_theme, apply = FALSE)
+```
+
+## Barbie Light Theme by emhogg
+
+![](images/barbielight_emhogg.png)
+
+```{r barbie_light}
+
+barbie_light <- "https://raw.githubusercontent.com/emhogg/r_studio_themes/main/Barbie_Light.rstheme"
+rstudioapi::addTheme(barbie_light, apply = FALSE)
+```
+
+If you like barbie light but don't like the lime green strings, see customized/adapted version below!
+
+## Adapted Barbie Light by ambstein (adapted from emhogg)
+
+![](images/Screenshot 2026-11-29 at 12.24.20 PM.png)
+
+```{r barbie_light_custom}
+
+rstudioapi::addTheme("https://raw.githubusercontent.com/ambstein/curated_RStudio_themes/main/Barbie_Light_custom.rstheme", apply = FALSE)
+```
+
+## Barbie Dark by emhogg
+
+![](images/barbiedark_emhogg.png)
+
+```{r barbie_dark}
+
+barbie_dark <- "https://raw.githubusercontent.com/emhogg/r_studio_themes/main/Barbie_Dark_v2.rstheme"
+rstudioapi::addTheme(barbie_dark, apply = FALSE)
+```
+
+## Goth Pastel themes by camilamedeiros
+
+MyBoldGothPastelDark
+
+![](images/Screenshot 2026-11-29 at 12.27.34 PM.png)
+
+Un-comment whichever ones you'd like to install
+
+```{r gothpastel}
+
+# GothPastels
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme", apply = FALSE)
+
+# GothPastels2
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels2.rstheme", apply = FALSE)
+
+# GothPastels3
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels3.rstheme", apply = FALSE)
+
+# MyBoldGothPastel
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastel.rstheme", apply = FALSE)
+
+# MyBoldGothPastelDark
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyBoldGothPastelDark.rstheme", apply = FALSE)
+
+# MyHappyGothPastel
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel.rstheme", apply = FALSE)
+
+# MyHappyGothPastel2
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/MyHappyGothPastel2.rstheme", apply = FALSE)
+
+# NaturePastelsGreen
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsGreen.rstheme", apply = FALSE)
+
+# NaturePastelsPink AKA NaturePastelstest
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePastelsPink.rstheme", apply = FALSE)
+
+# NaturePinkGreen
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/NaturePinkGreen.rstheme", apply = FALSE)
+
+# PantoneFallWinter23
+# addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/PantoneFallWinter23.rstheme", apply = FALSE)
+```

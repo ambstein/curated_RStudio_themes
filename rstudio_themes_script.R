@@ -21,6 +21,7 @@ remotes::install_github("aaronbaggett/youngmetro")
 
 # installing daRk Studio and KISS (Keep it Stupid Simple) ----
 remotes::install_github("rileytwo/darkstudio")
+darkstudio::activate()
 
 # installing Yule Studio (winter holiday themed theme lol just for funsies) ----
 yule_theme <- fs::path_temp("Yule-RStudio", ext = "rstheme")
@@ -58,7 +59,7 @@ barbie_dark <- "https://raw.githubusercontent.com/emhogg/r_studio_themes/main/Ba
 rstudioapi::addTheme(barbie_dark, apply = FALSE)
 
 # installing themes by camilamedeiros ----
-library(rstudioapi) # un-comment if necessary
+# library(rstudioapi) # un-comment if necessary
 # then
 # un-comment whichever one (or multiple) you'd like to install
 # addTheme("https://raw.githubusercontent.com/camilamedeiros/RThemes/main/GothPastels.rstheme", apply = FALSE)
