@@ -92,12 +92,12 @@
 }
 
 .ace_support.ace_function {
-  color: #64B879;
+  color: #7264b8;
 
 }
 
 .ace_support.ace_constant {
-  color: #7CE678;
+  color: #78d4e6;
 
 }
 
